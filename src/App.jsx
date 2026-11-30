@@ -349,7 +349,7 @@ export default function App() {
         alignItems: "center"     // Center vertically
       }} className=" w-100 h-100 d-flex justify-content-center align-items-center">
         <div className='d-flex flex-column justify-content-center align-items-center'>
-          <img className='spinner-grow' src={"https://crosswindspk.com/static/media/LOGO.4a57ca52.png"} />
+          <img className='spinner-grow' src={"https://crosswindspk.com/static/media/LOGO.20dc4ead5dd0fa1bc4d1.png"} />
         </div>
       </div>
       }
